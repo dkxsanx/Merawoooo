@@ -173,36 +173,38 @@ const usuarios = {
 
     "mariana": {
         nombre: "mariana",
-        password: "Medianoche",
-        pista: "La hora en la que empezaban nuestras mejores historias.",
-        titulo: "Una película sobre nosotras",
-        subtitulo: "Protagonistas: tú y yo",
+        password: "kefir",
+        pista: "Por culpa de esto casi me deshago en un transmi",
+        titulo: "A donde vamos a parar?",
+        subtitulo: "No lo sé, pero lo que si sé es...",
         mensaje: `
             # Escena uno
 
-            Si alguien filmara nuestras historias, nadie creería que son reales.
+            Llevo conociendote "poco" tiempo este año, pero si algo aprendi de ti es el valor de las personas no dependen de lo material o lo que brinden sino de sus acciones o de sus actitudes o disposicion
 
-            ## Reparto
+            ## Siendo así...
 
-            Tú, en el papel de la persona que **siempre dice sí** a los planes más raros.
-            Yo, intentando seguirte el ritmo.
+            Sé que la amistad de nosostros ha estado ausente en estos ultimos 2 meses, pero aun asi considero que fuiste una persona y parte fundamental de este año, valoré eso y lo valorare siempre
 
-            > Las mejores escenas fueron las que no estaban en el guion.
+            > Porque por mas problemas o personas que se planten a formar una barrera entre usted y yo, considero que soy merecedor de luchar por mi amistad y siempre querre verla bien y sana
 
-            Este texto es solo un ejemplo para ver cómo se lee en pantalla ancha.
+            Siempre sere feliz de sus logros, siempre la felicitare por cumplir sus metas y siempre que pueda y tu me lo permitas estare acompañandote ya sea en las malas o en las malparidas
 
-            ## Créditos finales
+            Y así como te lo dije hace mucho, te lo vuelvo a decir sin arrepentimiento de nada, sin resentimientos de ninguna cosa o de cualquier malentendido
+            Usted es como una hermana para mí, fue así y sera así por mucho tiempo y si dios lo permite por siempre.
 
-            Gracias por hacer que cada día tenga algo de película.
+            ## Ya para no hacerle este cuento mas largo
 
-            ~ Dirigida con cariño
+            Gracias por hacer que cada día que comparti con usted fuera un momento para recordar, y ya sea que tengamos o no diferencias quiero que consideres siempre la idea de que yo siempre tendre un espacio en mi vida para lo que es usted Mariana.
+
+            ~ Dirigida con cariño de parte de Daniel.
         `,
         imagenes: [
-            { src: "imagenes/sofia/foto1.svg", pie: "" },
-            { src: "imagenes/sofia/foto2.svg", pie: "" },
-            { src: "imagenes/sofia/foto3.svg", pie: "" }
+            { src: "imagenes/sofia/foto1.jpeg", pie: "" },
+            { src: "imagenes/sofia/foto2.jpeg", pie: "" },
+            { src: "imagenes/sofia/foto3.jpeg", pie: "" }
         ],
-        musica: null,
+        musica: "audio/mariana.mp3",
         diseno: {
             plantilla: "cine",
             fondo: "#050506",
